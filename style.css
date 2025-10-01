@@ -1,0 +1,127 @@
+:root {
+    /* Paleta de Cores do Google */
+    --google-blue: #4285F4;
+    --google-red: #EA4335;
+    --google-yellow: #FBBC05;
+    --google-green: #34A853;
+
+    /* Cores de Fundo e Texto */
+    --bg-light: #F8F9FA;
+    --bg-dark: #202124;
+    --text-primary: #202124;
+    --text-secondary: #5F6368;
+}
+
+/* Estilos gerais */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Modo de Acessibilidade (alto contraste) */
+body.acessibilidade-ativa {
+    background-color: black;
+    color: white;
+}
+
+body.acessibilidade-ativa h1, 
+body.acessibilidade-ativa h2, 
+body.acessibilidade-ativa h3 {
+    color: var(--google-yellow);
+}
+
+body.acessibilidade-ativa p {
+    color: #E8E8E8;
+}
+
+body.acessibilidade-ativa .jogo {
+    background-color: var(--bg-dark);
+    border: 2px solid var(--google-blue);
+    box-shadow: none;
+}
+
+/* Header e Botão de Acessibilidade */
+header {
+    background-color: var(--google-blue);
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-weight: 700;
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+#btnAcessibilidade {
+    background-color: var(--google-green);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#btnAcessibilidade:hover {
+    background-color: #2F924D;
+}
+
+/* Conteúdo Principal */
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.introducao {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.jogos-atuais {
+    text-align: center;
+}
+
+.container-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.jogo {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.jogo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.jogo h3 {
+    margin-top: 0;
+    color: var(--google-red);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--bg-dark);
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 3rem;
+}
